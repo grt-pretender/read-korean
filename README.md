@@ -1,2 +1,2 @@
-# read-japanese
-AI skill for reading and studying Japanese texts
+# read-korean
+AI skill for reading and studying Korean texts
